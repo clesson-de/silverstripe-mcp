@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<ruleset name="Silverstripe MCP">
+    <description>PSR-12 with native Silverstripe controller/form method names.</description>
+    <file>src</file>
+    <exclude-pattern>vendor/*</exclude-pattern>
+    <rule ref="PSR12"/>
+    <rule ref="PSR1.Methods.CamelCapsMethodName.NotCamelCaps">
+        <exclude-pattern>*/src/Controller/*</exclude-pattern>
+    </rule>
+</ruleset>

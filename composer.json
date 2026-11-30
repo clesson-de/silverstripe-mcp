@@ -1,0 +1,47 @@
+{
+    "name": "clesson-de/silverstripe-mcp",
+    "description": "Permission-aware MCP integration for Silverstripe CMS",
+    "type": "silverstripe-vendormodule",
+    "license": "BSD-3-Clause",
+    "require": {
+        "php": "^8.5",
+        "silverstripe/framework": "^6.1",
+        "silverstripe/cms": "^6.1",
+        "silverstripe/admin": "^3",
+        "silverstripe/versioned": "^3",
+        "mcp/sdk": "^0.10",
+        "league/oauth2-server": "^9",
+        "lcobucci/jwt": "^5",
+        "firebase/php-jwt": "^7",
+        "guzzlehttp/psr7": "^2",
+        "psr/http-message": "^2",
+        "psr/log": "^3",
+        "symfony/html-sanitizer": "^7",
+        "psr/http-server-handler": "^1",
+        "defuse/php-encryption": "^2.4",
+        "symfony/console": "^7"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11",
+        "silverstripe/config": "^3",
+        "symfony/finder": "^7",
+        "squizlabs/php_codesniffer": "^4",
+        "clesson-de/silverstripe-codeguard": "^0.0.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Clesson\\MCP\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Clesson\\MCP\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "silverstripe/vendor-plugin": true
+        }
+    }
+}

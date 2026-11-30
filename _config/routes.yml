@@ -1,0 +1,12 @@
+---
+Name: mcp-routes
+After:
+  - '#rootroutes'
+---
+SilverStripe\Control\Director:
+  rules:
+    '.well-known/oauth-protected-resource/mcp': '%$Clesson\MCP\Controller\MetadataController'
+    '.well-known/oauth-authorization-server/mcp-oauth': '%$Clesson\MCP\Controller\MetadataController'
+    'mcp-oauth//$Action': '%$Clesson\MCP\Controller\OAuthController'
+    'mcp-grants//$Action': '%$Clesson\MCP\Controller\GrantController'
+    'mcp': '%$Clesson\MCP\Controller\McpController'

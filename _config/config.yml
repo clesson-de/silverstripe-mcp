@@ -1,0 +1,9 @@
+---
+Name: mcp-config
+---
+Clesson\MCP\Service\ServerConfiguration:
+  enabled: false
+  resource: ''
+  issuer: ''
+  types: []
+  clients: []
