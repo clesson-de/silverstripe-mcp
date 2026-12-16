@@ -3,3 +3,8 @@
 /composer.lock
 /.phpunit.cache/
 /public/assets/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
