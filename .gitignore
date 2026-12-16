@@ -8,3 +8,9 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Installation and build output
+/node_modules/
+/public/
+.phpunit.result.cache
+.env
