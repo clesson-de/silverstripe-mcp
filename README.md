@@ -1,9 +1,7 @@
 # Silverstripe CMS MCP
 
-[![CI](
-
-[Deutsch](docs/de/anleitung.md) · [Français](docs/fr/guide.md) ·
-[Español](docs/es/guia.md) · [Italiano](docs/it/guida.md)
+User guides: [English](docs/en/userguide.md) · [Deutsch](docs/de/userguide.md) · [Français](docs/fr/userguide.md) ·
+[Italiano](docs/it/userguide.md) · [Nederlands](docs/nl/userguide.md) · [Español](docs/es/userguide.md)
 
 ## Overview
 
@@ -35,7 +33,7 @@ pre-1.0; upgrade it only after rerunning protocol contracts.
 
 The server starts **disabled**, with no exposed models or clients. The packages
 are not published yet; a development install needs local Composer path
-repositories with an explicit development version, not a production workaround
+repositories with an explicit version, not a production workaround
 in these manifests.
 
 ## Developer Documentation

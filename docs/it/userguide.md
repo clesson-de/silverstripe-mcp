@@ -11,8 +11,8 @@ verificare gli hook di scrittura del progetto, la configurazione proxy/TLS,
 i permessi e il comportamento sotto carico nell'ambiente di destinazione reale.
 
 Il [README in inglese](../../README.md) rimane il riferimento tecnico.
-Altre lingue: [Deutsch](../de/anleitung.md) · [Français](../fr/guide.md) ·
-[Español](../es/guia.md).
+Altre lingue: [English](../en/userguide.md) · [Deutsch](../de/userguide.md) ·
+[Français](../fr/userguide.md) · [Nederlands](../nl/userguide.md) · [Español](../es/userguide.md).
 
 ## Indice
 
@@ -47,7 +47,7 @@ lock consultivi («advisory locks»). Il server utilizza Streamable HTTP.
 ## Installazione
 
 I pacchetti non sono ancora pubblicati. Per lo sviluppo locale, utilizzare
-repository Composer di tipo `path` con una versione di sviluppo esplicita.
+repository Composer di tipo `path` con una versione esplicita.
 Esempio per il core, se la sua directory si trova accanto al progetto applicativo:
 
 ```json
@@ -58,7 +58,7 @@ Esempio per il core, se la sua directory si trova accanto al progetto applicativ
       "url": "../silverstripe-mcp",
       "options": {
         "versions": {
-          "clesson-de/silverstripe-mcp": "dev-main"
+          "clesson-de/silverstripe-mcp": "0.1.0"
         }
       }
     }
@@ -70,11 +70,11 @@ Integrare la voce nel `composer.json` esistente senza sostituire il resto.
 Adattare il percorso alla propria struttura di directory, quindi eseguire:
 
 ```sh
-composer require clesson-de/silverstripe-mcp:dev-main
+composer require "clesson-de/silverstripe-mcp:^0.1"
 ```
 
 Durante lo sviluppo, anche ciascun adattatore opzionale richiede un proprio
-repository `path` e una versione di sviluppo esplicita.
+repository `path` e una versione esplicita.
 
 Le installazioni ordinarie sono previste **solo dopo la pubblicazione**:
 

@@ -10,8 +10,8 @@ die projektspezifischen Schreib-Hooks sowie Proxy/TLS, Berechtigungen und
 Lastverhalten in der tatsächlichen Zielumgebung zu prüfen.
 
 Die [englische README](../../README.md) bleibt als technische Referenz erhalten.
-Weitere Sprachen: [Français](../fr/guide.md) · [Español](../es/guia.md) ·
-[Italiano](../it/guida.md).
+Weitere Sprachen: [English](../en/userguide.md) · [Français](../fr/userguide.md) ·
+[Italiano](../it/userguide.md) · [Nederlands](../nl/userguide.md) · [Español](../es/userguide.md).
 
 ## Inhalt
 
@@ -46,7 +46,7 @@ Transaktionen und Advisory Locks. Der Server verwendet Streamable HTTP.
 ## Installation
 
 Die Pakete sind noch nicht veröffentlicht. Für die lokale Entwicklung müssen
-sie über Composer-Path-Repositories mit einer expliziten Entwicklungsversion
+sie über Composer-Path-Repositories mit einer expliziten Version
 eingebunden werden. Beispiel für den Core, wenn sein Verzeichnis neben dem
 Anwendungsprojekt liegt:
 
@@ -58,7 +58,7 @@ Anwendungsprojekt liegt:
       "url": "../silverstripe-mcp",
       "options": {
         "versions": {
-          "clesson-de/silverstripe-mcp": "dev-main"
+          "clesson-de/silverstripe-mcp": "0.1.0"
         }
       }
     }
@@ -70,11 +70,11 @@ Den Eintrag in die bestehende `composer.json` integrieren, nicht deren übrigen
 Inhalt ersetzen. Den Pfad an die eigene Verzeichnisstruktur anpassen, danach:
 
 ```sh
-composer require clesson-de/silverstripe-mcp:dev-main
+composer require "clesson-de/silverstripe-mcp:^0.1"
 ```
 
 Optionale Adapter benötigen während der Entwicklung jeweils ebenfalls ein
-Path-Repository und eine explizite Entwicklungsversion.
+Path-Repository und eine explizite Version.
 
 **Erst nach Veröffentlichung** sind reguläre Installationen vorgesehen:
 
@@ -392,7 +392,8 @@ Clesson\MCPFluent\Content\FluentContext:
   # Optional: domain: 'cms.example.test'
 ```
 
-Die native Fluent-Konfiguration der Modelle erfolgt unabhängig davon.
+Die Codes an die Sprachen des Projekts anpassen. Die native
+Fluent-Konfiguration der Modelle erfolgt unabhängig davon.
 Benutzer benötigen zusätzlich die nativen Fluent-Rechte für die gewählte
 Sprache. Lokalisierte Inhaltsoperationen verlangen eine ausdrückliche
 `locale`, beispielsweise `"locale": "de_DE"`. Erlaubte Sprachcodes stehen in

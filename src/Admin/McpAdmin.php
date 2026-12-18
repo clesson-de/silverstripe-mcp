@@ -19,6 +19,8 @@ class McpAdmin extends ModelAdmin
 {
     private static string $url_segment = 'mcp';
     private static string $menu_title = 'MCP access and audit';
+    private static float $menu_priority = -0.5;
+    private static string $menu_icon_class = 'font-icon-database';
     private static array $managed_models = [OAuthCredential::class, AuditEvent::class];
 
     /** Additional MCP content permissions never grant administration access. */

@@ -11,8 +11,8 @@ les hooks d'écriture propres au projet, la configuration proxy/TLS, les droits
 d'accès et le comportement sous charge dans l'environnement cible réel.
 
 Le [README en anglais](../../README.md) reste la référence technique.
-Autres langues : [Deutsch](../de/anleitung.md) · [Español](../es/guia.md) ·
-[Italiano](../it/guida.md).
+Autres langues : [English](../en/userguide.md) · [Deutsch](../de/userguide.md) ·
+[Italiano](../it/userguide.md) · [Nederlands](../nl/userguide.md) · [Español](../es/userguide.md).
 
 ## Sommaire
 
@@ -47,7 +47,7 @@ verrous consultatifs (« advisory locks »). Le serveur utilise Streamable HTTP.
 ## Installation
 
 Les paquets ne sont pas encore publiés. Pour le développement local, utilisez
-des dépôts Composer de type `path` avec une version de développement explicite.
+des dépôts Composer de type `path` avec une version explicite.
 Exemple pour le cœur, si son répertoire se trouve à côté du projet applicatif :
 
 ```json
@@ -58,7 +58,7 @@ Exemple pour le cœur, si son répertoire se trouve à côté du projet applicat
       "url": "../silverstripe-mcp",
       "options": {
         "versions": {
-          "clesson-de/silverstripe-mcp": "dev-main"
+          "clesson-de/silverstripe-mcp": "0.1.0"
         }
       }
     }
@@ -70,11 +70,11 @@ Intégrez cette entrée au `composer.json` existant sans remplacer son contenu.
 Adaptez le chemin à votre arborescence, puis exécutez :
 
 ```sh
-composer require clesson-de/silverstripe-mcp:dev-main
+composer require "clesson-de/silverstripe-mcp:^0.1"
 ```
 
 Pendant le développement, chaque adaptateur facultatif nécessite également
-son propre dépôt `path` et une version de développement explicite.
+son propre dépôt `path` et une version explicite.
 
 Les installations standard sont prévues **uniquement après publication** :
 
