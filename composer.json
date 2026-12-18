@@ -1,8 +1,30 @@
 {
     "name": "clesson-de/silverstripe-mcp",
-    "description": "Permission-aware MCP integration for Silverstripe CMS",
+    "description": "Permission-aware MCP server for Silverstripe CMS that lets AI assistants create and edit approved content via OAuth.",
     "type": "silverstripe-vendormodule",
+    "keywords": [
+        "silverstripe",
+        "cms",
+        "mcp",
+        "model-context-protocol",
+        "ai",
+        "oauth2",
+        "llm"
+    ],
+    "homepage": "https://github.com/clesson-de/silverstripe-mcp",
     "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Kai Feldmaier",
+            "email": "kai.feldmaier@clesson.de",
+            "homepage": "https://clesson.de"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/clesson-de/silverstripe-mcp/issues",
+        "source": "https://github.com/clesson-de/silverstripe-mcp",
+        "docs": "https://github.com/clesson-de/silverstripe-mcp/tree/main/docs"
+    },
     "require": {
         "php": "^8.5",
         "silverstripe/framework": "^6.1",
@@ -27,6 +49,10 @@
         "symfony/finder": "^7",
         "squizlabs/php_codesniffer": "^4",
         "clesson-de/silverstripe-codeguard": "^0.0.3"
+    },
+    "suggest": {
+        "clesson-de/silverstripe-mcp-elemental": "Lets MCP clients work with Elemental content blocks.",
+        "clesson-de/silverstripe-mcp-fluent": "Isolates MCP content operations per Fluent locale."
     },
     "autoload": {
         "psr-4": {
